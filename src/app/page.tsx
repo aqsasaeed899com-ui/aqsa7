@@ -40,7 +40,7 @@ export default function HomePage() {
         <section id="home" className="text-center py-12">
           <h2 className="text-4xl font-bold mb-4">Simple & Clean Design</h2>
           <p className="text-xl text-muted-foreground mb-8">
-            Mian Muhammad Asif Langrah
+            Aqsa Saeed
           </p>
           <button
             onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })}
@@ -106,15 +106,15 @@ export default function HomePage() {
               <div className="space-y-3">
                 <p className="flex items-center gap-3">
                   <span className="font-semibold">Email:</span>
-                  <span className="text-muted-foreground">hello@example.com</span>
+                  <span className="text-muted-foreground">aqsasaees899899@gmail.com</span>
                 </p>
                 <p className="flex items-center gap-3">
                   <span className="font-semibold">Phone:</span>
-                  <span className="text-muted-foreground">(555) 123-4567</span>
+                  <span className="text-muted-foreground">0328862421</span>
                 </p>
                 <p className="flex items-center gap-3">
                   <span className="font-semibold">Address:</span>
-                  <span className="text-muted-foreground">123 Web Street, Digital City</span>
+                  <span className="text-muted-foreground">bhowana ciniot road, Digital City</span>
                 </p>
               </div>
             </div>
@@ -127,7 +127,7 @@ export default function HomePage() {
             >
               <div>
                 <label htmlFor="name" className="block text-sm font-medium mb-2">
-                  Name
+                  aqsa
                 </label>
                 <input
                   type="text"
